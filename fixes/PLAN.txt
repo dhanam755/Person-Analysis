@@ -1,0 +1,9 @@
+Pending corrective edit plan (no tool execution):
+1) Fix config usage in app/main.py:
+   - call get_config(...) with resize_w=640, resize_h=480, height_scale_cm_per_px=0.30
+   - remove cfg.resize usage; resize frames to exactly (cfg.resize_w,cfg.resize_h) before inference.
+2) Implement outputs video saving + screenshot on reid.
+3) Update tracker to compute height_cm and last_position center, and expose reid event.
+4) Replace runtime_data with required person_database schema and update every frame.
+5) Update overlay and final report formatting.
+
